@@ -1,18 +1,31 @@
 {
-  "lastUpdated": "2026-12-07T13:54:45.195Z",
+  "lastUpdated": "2026-12-08T14:42:53.564Z",
   "channelId": "UCe22Bcwd_GCpTjLxn83zl7A",
   "channelTitle": "先斗寧 / Ponto Nei 【にじさんじ】",
   "videos": [
     {
-      "id": "UQfJRHEWZTM",
-      "title": "【ゼルダの伝説 時のオカリナ リメイク│02】冒険の幕開け！あっちもこっちも気になる…【先斗寧/にじさんじ】",
-      "thumbnail": "https://img.youtube.com/vi/UQfJRHEWZTM/maxresdefault.jpg?v=6b16a64a",
-      "publishedAt": "2026-12-07T12:27:51Z",
+      "id": "fR4Cn4ANg20",
+      "title": "【ゼルダの伝説 時のオカリナ リメイク│03】びっくり箇所を的確に踏む女と動じない勇者【先斗寧/にじさんじ】",
+      "thumbnail": "https://img.youtube.com/vi/fR4Cn4ANg20/maxresdefault.jpg?v=6b17f8a5",
+      "publishedAt": "2026-12-08T12:31:30Z",
       "durationDisplay": "0:00",
       "category": "短视频",
       "series": "塞尔达传说",
-      "url": "https://www.youtube.com/watch?v=UQfJRHEWZTM",
+      "url": "https://www.youtube.com/watch?v=fR4Cn4ANg20",
       "isShort": true,
+      "isCollaboration": false,
+      "collaborators": []
+    },
+    {
+      "id": "UQfJRHEWZTM",
+      "title": "【ゼルダの伝説 時のオカリナ リメイク│02】冒険の幕開け！あっちもこっちも気になる…【先斗寧/にじさんじ】",
+      "thumbnail": "https://img.youtube.com/vi/UQfJRHEWZTM/maxresdefault.jpg",
+      "publishedAt": "2026-12-07T17:46:54Z",
+      "durationDisplay": "4:34:50",
+      "category": "录播",
+      "series": "塞尔达传说",
+      "url": "https://www.youtube.com/watch?v=UQfJRHEWZTM",
+      "isShort": false,
       "isCollaboration": false,
       "collaborators": []
     },
